@@ -34,6 +34,6 @@ Jones, R. S., Small, D., Cahill, N., Bentley, M. J., & Whitehouse, P. L. (2019).
 
 Lifton, N., Sato, T., & Dunai, T. J. (2014). Scaling in situ cosmogenic nuclide production rates using analytical approximations to atmospheric cosmic-ray fluxes. Earth and Planetary Science Letters, 386, 149–160. https://doi.org/10.1016/j.epsl.2013.10.052
 
-North, R.,  Rixon, R., Barrows, T.T., Wilcken, K., Di Nicola, L., Stuart, F., Le Brocq, A. and Fogwill, C. (2026), Long-term stability of ice sheet thickness around central Antarctic Peninsula nunataks. Communications Earth and Environment.
+North, R., Barrows, T.T., Wilcken, K., Di Nicola, L., Stuart, F., Le Brocq, A. and Fogwill, C. (2026), Long-term stability of ice sheet thickness around central Antarctic Peninsula nunataks. Communications Earth and Environment.
 
 Vermeesch, P. (2007). CosmoCalc: An Excel add-in for cosmogenic nuclide calculations. Geochemistry, Geophysics, Geosystems, 8(8), 1–14. https://doi.org/10.1029/2006GC001530
