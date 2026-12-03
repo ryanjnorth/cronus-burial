@@ -14,7 +14,7 @@ This notebook also produces two-isotope plots ('banana plots') which are a direc
 
 The notebook features markdown cells that guide you through the configuration and calculations. Using this notebook and its outputs should **appropriately credit 
 Balco et al. (2008), Vermeesch (2007), and Jones et al. (2019)**. If calculating paired burial-exposure or burial-erosion results, please also accompanying 
-paper **North et al. (in review)**. 
+paper **North et al. (2026)**. 
 
 Built by Ryan North [rnorth.academic @ gmail . com] with assistance from Gemini 3.1 Pro and Claude Opus 4.8. 
 
